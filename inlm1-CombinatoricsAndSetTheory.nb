@@ -1,0 +1,86 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      2553,         78]
+NotebookOptionsPosition[      1750,         56]
+NotebookOutlinePosition[      2157,         72]
+CellTagsIndexPosition[      2114,         69]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Combinatorics and Set Theory", "Title",
+ CellChangeTimes->{{3.9351592294094296`*^9, 
+  3.9351592304657955`*^9}},ExpressionUUID->"3fc3e1e5-9de3-164f-a600-\
+2a6a5ed03e43"],
+
+Cell[TextData[StyleBox["Author: Daniel Sherif\nEmail: dsherif@kth.se",
+ FontWeight->"Bold",
+ FontColor->RGBColor[1., 1., 1.]]], "Subsubtitle",
+ CellChangeTimes->{{3.935159254171232*^9, 
+  3.9351592621286182`*^9}},ExpressionUUID->"357eaea2-5fcc-af4b-b6f2-\
+c7d9e6eccae8"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[StyleBox["Summary",
+ FontColor->RGBColor[1., 1., 1.]]], "Section",
+ CellChangeTimes->{{3.935159318838505*^9, 
+  3.9351593195958767`*^9}},ExpressionUUID->"a42e87d9-b953-ed4d-9bde-\
+bf97d7e6a773"],
+
+Cell[TextData[StyleBox["Remember to add results in the summary aswell. Write \
+this last.",
+ FontColor->RGBColor[1., 1., 1.]]], "Text",
+ CellChangeTimes->{{3.9351593445317516`*^9, 
+  3.9351593673291264`*^9}},ExpressionUUID->"d78ad37c-5e3a-1b46-9373-\
+8b431500ec98"]
+}, Open  ]],
+
+Cell["Number Of Paths", "Section",
+ CellChangeTimes->{{3.9351593895894413`*^9, 3.935159420613474*^9}},
+ FontColor->RGBColor[
+  1., 1., 1.],ExpressionUUID->"22094e55-cf20-194e-bceb-071514f7e04a"]
+}, Open  ]]
+},
+WindowSize->{1440, 755.25},
+WindowMargins->{{-6, Automatic}, {Automatic, -6}},
+FrontEndVersion->"14.1 for Microsoft Windows (64-bit) (July 16, 2024)",
+StyleDefinitions->"ReverseColor.nb",
+ExpressionUUID->"0d4d836a-4f5a-ee47-b0da-5e104712c720"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 175, 3, 96, "Title",ExpressionUUID->"3fc3e1e5-9de3-164f-a600-2a6a5ed03e43"],
+Cell[754, 27, 270, 5, 51, "Subsubtitle",ExpressionUUID->"357eaea2-5fcc-af4b-b6f2-c7d9e6eccae8"],
+Cell[CellGroupData[{
+Cell[1049, 36, 208, 4, 66, "Section",ExpressionUUID->"a42e87d9-b953-ed4d-9bde-bf97d7e6a773"],
+Cell[1260, 42, 265, 5, 36, "Text",ExpressionUUID->"d78ad37c-5e3a-1b46-9373-8b431500ec98"]
+}, Open  ]],
+Cell[1540, 50, 194, 3, 66, "Section",ExpressionUUID->"22094e55-cf20-194e-bceb-071514f7e04a"]
+}, Open  ]]
+}
+]
+*)
+
